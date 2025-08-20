@@ -1,0 +1,38 @@
+/* styles.css */
+.chat-container {
+  grid-column-start: 1;
+  grid-column-end: 9;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+}
+
+.chat-inner {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.5rem;
+  width: 2.5rem;
+  border-radius: 9999px;
+  background-color: #16a34a; /* green-600 */
+  flex-shrink: 0;
+}
+
+.message {
+  position: relative;
+  margin-left: 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  background-color: rgba(0, 0, 0, 0.25);
+  padding-top: 0.75rem;
+  padding-bottom: 0.5rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  border-radius: 0.75rem;
+}
